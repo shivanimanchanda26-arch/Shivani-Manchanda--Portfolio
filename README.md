@@ -1,4 +1,4 @@
-# Shivani-Manchanda--Portfolio
+# shivanimanchanda26-arch
 My GitHub profile README
 <h1 align="center">Hi, I'm Shivani Manchanda 👋</h1>
 <h3 align="center">Senior Technology Consultant @ EY | AI/ML Engineer | Building Trustworthy AI for Healthcare</h3>
